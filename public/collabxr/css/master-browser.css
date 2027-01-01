@@ -1,0 +1,126 @@
+body {
+    margin: 0;
+    overflow-x: hidden;
+    background: #f0f4f8;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #1e293b;
+}
+
+.mb-page {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 32px 24px 64px;
+}
+
+.mb-teaser {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    padding: 8px 16px;
+    background: #fff;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.mb-teaser img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mb-cap {
+    max-width: 74ch;
+    margin: 10px auto 32px;
+    text-align: center;
+    font-size: 13px;
+    color: #000;
+}
+
+.mb-figs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.mb-figs figure {
+    margin: 0;
+    padding: 18px 20px 16px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.mb-figs img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.mb-figs figcaption {
+    margin-top: 12px;
+    padding-top: 10px;
+    text-align: center;
+    font-size: 12.5px;
+    color: #000;
+    border-top: 1px solid #f1f5f9;
+}
+
+@media (max-width: 700px) {
+    .mb-figs {
+        grid-template-columns: 1fr;
+    }
+}
+
+.mb-audit {
+    margin-bottom: 20px;
+    padding: 18px 22px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    overflow-x: auto;
+}
+
+.mb-audit h2 {
+    margin: 0 0 12px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #0f766e;
+}
+
+.mb-audit table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+}
+
+.mb-audit th {
+    padding: 7px 10px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-align: left;
+    text-transform: uppercase;
+    color: #64748b;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.mb-audit td {
+    padding: 8px 10px;
+    vertical-align: top;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.mb-audit td:first-child {
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.mb-audit .mb-note {
+    max-width: 78ch;
+    margin: 12px 0 0;
+    font-size: 12.5px;
+    color: #475569;
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="100%" style="font-family:-apple-system,Segoe UI,sans-serif;background:#fff">
+<rect width="920" height="490" fill="#ffffff"/>
+<text x="156" y="55" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Generic task</text>
+<text x="746" y="55" font-size="22" font-weight="400" fill="#111827">n=312</text>
+<rect x="168.0" y="30" width="87.2" height="34" fill="#2F80ED"/>
+<text x="211.6" y="55" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">15%</text>
+<rect x="255.2" y="30" width="437.0" height="34" fill="#EF312B"/>
+<text x="473.6" y="55" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">77%</text>
+<rect x="692.1" y="30" width="37.9" height="34" fill="#00A65A"/>
+<rect x="730.0" y="30" width="3.4" height="34" fill="#FFB000"/>
+<text x="156" y="103" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Social</text>
+<text x="746" y="103" font-size="22" font-weight="400" fill="#111827">n=140</text>
+<rect x="168.0" y="78" width="294.9" height="34" fill="#2F80ED"/>
+<text x="315.4" y="103" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">52%</text>
+<rect x="462.9" y="78" width="177.7" height="34" fill="#EF312B"/>
+<text x="551.7" y="103" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">31%</text>
+<rect x="640.6" y="78" width="92.8" height="34" fill="#00A65A"/>
+<text x="687.0" y="103" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">16%</text>
+<text x="156" y="151" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Education</text>
+<text x="746" y="151" font-size="22" font-weight="400" fill="#111827">n=101</text>
+<rect x="168.0" y="126" width="123.4" height="34" fill="#2F80ED"/>
+<text x="229.7" y="151" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">22%</text>
+<rect x="291.4" y="126" width="380.9" height="34" fill="#EF312B"/>
+<text x="481.8" y="151" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">67%</text>
+<rect x="672.3" y="126" width="56.0" height="34" fill="#00A65A"/>
+<text x="700.3" y="151" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">10%</text>
+<rect x="728.3" y="126" width="5.7" height="34" fill="#FFB000"/>
+<text x="156" y="199" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Manufacturing</text>
+<text x="746" y="199" font-size="22" font-weight="400" fill="#111827">n=62</text>
+<rect x="168.0" y="174" width="301.1" height="34" fill="#EF312B"/>
+<text x="318.6" y="199" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">53%</text>
+<rect x="469.1" y="174" width="109.8" height="34" fill="#00A65A"/>
+<text x="524.0" y="199" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">19%</text>
+<rect x="578.9" y="174" width="155.1" height="34" fill="#FFB000"/>
+<text x="656.5" y="199" text-anchor="middle" font-size="22" font-weight="400" fill="#111827">27%</text>
+<text x="156" y="247" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Healthcare</text>
+<text x="746" y="247" font-size="22" font-weight="400" fill="#111827">n=37</text>
+<rect x="168.0" y="222" width="137.5" height="34" fill="#EF312B"/>
+<text x="236.8" y="247" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">24%</text>
+<rect x="305.5" y="222" width="107.0" height="34" fill="#00A65A"/>
+<text x="359.0" y="247" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">19%</text>
+<rect x="412.5" y="222" width="321.5" height="34" fill="#FFB000"/>
+<text x="573.3" y="247" text-anchor="middle" font-size="22" font-weight="400" fill="#111827">57%</text>
+<text x="156" y="295" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Architecture</text>
+<text x="746" y="295" font-size="22" font-weight="400" fill="#111827">n=35</text>
+<rect x="168.0" y="270" width="501.5" height="34" fill="#EF312B"/>
+<text x="418.7" y="295" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">89%</text>
+<rect x="669.5" y="270" width="32.3" height="34" fill="#00A65A"/>
+<rect x="701.7" y="270" width="32.3" height="34" fill="#FFB000"/>
+<text x="156" y="343" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Military</text>
+<text x="746" y="343" font-size="22" font-weight="400" fill="#111827">n=10</text>
+<rect x="168.0" y="318" width="169.8" height="34" fill="#EF312B"/>
+<text x="252.9" y="343" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">30%</text>
+<rect x="337.8" y="318" width="396.2" height="34" fill="#FFB000"/>
+<text x="535.9" y="343" text-anchor="middle" font-size="22" font-weight="400" fill="#111827">70%</text>
+<text x="156" y="391" text-anchor="end" font-size="22" font-weight="400" fill="#111827">Sport</text>
+<text x="746" y="391" font-size="22" font-weight="400" fill="#111827">n=3</text>
+<rect x="168.0" y="366" width="566.0" height="34" fill="#00A65A"/>
+<text x="451.0" y="391" text-anchor="middle" font-size="22" font-weight="400" fill="#ffffff">100%</text>
+<rect x="62.8" y="438" width="794.5" height="40.0" fill="#ffffff" stroke="#000" stroke-width="1"/>
+<rect x="77.8" y="449.2" width="17.5" height="17.5" fill="#2F80ED"/><text x="103.2" y="464.2" font-size="20" fill="#111827">L1 transactional</text>
+<rect x="295.8" y="449.2" width="17.5" height="17.5" fill="#EF312B"/><text x="321.2" y="464.2" font-size="20" fill="#111827">L2 spatial</text>
+<rect x="450.0" y="449.2" width="17.5" height="17.5" fill="#00A65A"/><text x="475.5" y="464.2" font-size="20" fill="#111827">L3 embodied</text>
+<rect x="614.9" y="449.2" width="17.5" height="17.5" fill="#FFB000"/><text x="640.4" y="464.2" font-size="20" fill="#111827">L4 high-risk-remote</text>
+</svg>

@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    background: #f0f4f8;
+    font-size: 14px;
+    line-height: 1.55;
+    color: #1e293b;
+}
+
+.ix-page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 64px;
+}
+
+.ix-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.ix-list li {
+    margin-bottom: 12px;
+    padding: 18px 22px;
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.ix-list a {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #0f766e;
+    text-decoration: none;
+}
+
+.ix-list a:hover {
+    text-decoration: underline;
+}
+
+.ix-list span {
+    display: block;
+    margin-top: 4px;
+    font-size: 13px;
+    color: #475569;
+}

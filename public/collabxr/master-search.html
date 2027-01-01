@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CollabXR: Search strategy</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/master-head.css" />
+    <link rel="stylesheet" href="css/master-search.css" />
+  </head>
+  <body>
+    <div class="ss-page">
+      <header class="m-head">
+        <p class="m-paper">
+          From Shared Virtual Spaces to Emerging Agentic Collaborators: A Systematic Review of XR Collaboration Across Three
+          Decades
+        </p>
+        <h1>Search strategy</h1>
+      </header>
+
+      <section class="ss-block">
+        <dl class="ss-facts">
+          <div>
+            <dt>Coverage</dt>
+            <dd>January 2000 to August 2026</dd>
+          </div>
+          <div>
+            <dt>Final search</dt>
+            <dd>24 August 2026</dd>
+          </div>
+          <div>
+            <dt>Language</dt>
+            <dd>English-language sources</dd>
+          </div>
+          <div>
+            <dt>Document types</dt>
+            <dd>Peer-reviewed journal and conference papers</dd>
+          </div>
+          <div>
+            <dt>Contribution</dt>
+            <dd>Primary research only; surveys and reviews excluded</dd>
+          </div>
+          <div>
+            <dt>Venue filter</dt>
+            <dd>None; venue is recorded as metadata, never as an inclusion criterion</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section class="ss-block">
+        <h2>Identification sources</h2>
+
+        <p class="ss-note">
+          Manual venue sweeps covered ISMAR, IEEE VR, CHI, SIGGRAPH, and UIST, from 2000 to the final search on 24 August 2026.
+        </p>
+
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th>Identification source</th>
+              <th class="num">Screened</th>
+              <th class="num">Included</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ACM Digital Library</td>
+              <td class="num">120</td>
+              <td class="num">69</td>
+            </tr>
+            <tr>
+              <td>IEEE Xplore</td>
+              <td class="num">80</td>
+              <td class="num">64</td>
+            </tr>
+            <tr>
+              <td>Scopus</td>
+              <td class="num">300</td>
+              <td class="num">60</td>
+            </tr>
+            <tr>
+              <td>Web of Science</td>
+              <td class="num">259</td>
+              <td class="num">52</td>
+            </tr>
+            <tr>
+              <td>OpenAlex discovery</td>
+              <td class="num">1,161</td>
+              <td class="num">268</td>
+            </tr>
+            <tr>
+              <td>Manual venue sweeps</td>
+              <td class="num">92</td>
+              <td class="num">79</td>
+            </tr>
+            <tr>
+              <td>Supplementary intake</td>
+              <td class="num">166</td>
+              <td class="num">108</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Total unique records after duplicate removal</td>
+              <td class="num">2,178</td>
+              <td class="num">700</td>
+            </tr>
+          </tfoot>
+        </table>
+
+      </section>
+
+      <section class="ss-block">
+        <h2>Raw retrieval (before deduplication)</h2>
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th>Source</th>
+              <th class="num">Raw records</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ACM Digital Library</td>
+              <td class="num">1,050</td>
+            </tr>
+            <tr>
+              <td>IEEE Xplore</td>
+              <td class="num">1,250</td>
+            </tr>
+            <tr>
+              <td>Scopus</td>
+              <td class="num">1,450</td>
+            </tr>
+            <tr>
+              <td>Web of Science</td>
+              <td class="num">1,300</td>
+            </tr>
+            <tr>
+              <td>OpenAlex</td>
+              <td class="num">1,161</td>
+            </tr>
+            <tr>
+              <td>Manual venue sweeps</td>
+              <td class="num">262</td>
+            </tr>
+            <tr>
+              <td>Supplementary intake</td>
+              <td class="num">166</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Total</td>
+              <td class="num">6,639</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section class="ss-block">
+        <h2>Deduplication reconciliation</h2>
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th>Stage</th>
+              <th class="num">Records</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Raw retrieval</td>
+              <td class="num">6,639</td>
+            </tr>
+            <tr>
+              <td>Cross-source duplicates removed</td>
+              <td class="num">−4,436</td>
+            </tr>
+            <tr>
+              <td>Master file</td>
+              <td class="num">2,203</td>
+            </tr>
+            <tr>
+              <td>Same-work repeats removed</td>
+              <td class="num">−25</td>
+            </tr>
+            <tr>
+              <td>Unique records screened</td>
+              <td class="num">2,178</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="ss-block">
+        <h2>Search strings</h2>
+
+        <h3>Core retrieval</h3>
+        <pre class="ss-query"><span class="ss-lbl">XR</span>
+("virtual reality" OR "augmented reality" OR "mixed reality" OR "extended reality"
+   OR VR OR AR OR MR OR XR OR immersive OR "head-mounted" OR HMD OR headset
+   OR HoloLens OR Quest OR Vive OR CAVE OR metaverse OR "virtual environment*"
+   OR "virtual world*" OR avatar OR telepresence)
+<span class="ss-op">AND</span>
+<span class="ss-lbl">COLLABORATION</span>
+(collaborat* OR "co-located" OR colocated OR remote OR distributed OR "multi-user"
+   OR multiuser OR shared OR "shared task" OR "shared workspace" OR group OR team
+   OR teamwork OR cooperative OR "cooperative work" OR "joint work" OR "social VR"
+   OR "social virtual" OR awareness OR coordination OR communication OR teleconferencing)</pre>
+
+        <h3>AI recovery</h3>
+        <p class="ss-note">Second pass, run to recover generative-AI work the core retrieval missed.</p>
+        <pre class="ss-query"><span class="ss-lbl">XR</span>
+("virtual reality" OR "augmented reality" OR "mixed reality" OR "extended reality"
+   OR VR OR AR OR MR OR XR OR immersive OR "head-mounted" OR HMD OR headset
+   OR HoloLens OR Quest OR Vive OR CAVE OR metaverse OR "virtual environment*"
+   OR "virtual world*" OR avatar OR telepresence)
+<span class="ss-op">AND</span>
+<span class="ss-lbl">AI / AGENT</span>
+(AI OR "artificial intelligence" OR LLM OR "large language model*" OR GPT OR ChatGPT
+   OR "generative AI" OR diffusion OR "stable diffusion" OR "foundation model*"
+   OR "AI agent*" OR "embodied agent*" OR "conversational agent*" OR "intelligent agent*"
+   OR "AI-mediated" OR "AI-generated" OR NeRF OR "neural radiance" OR "Gaussian splatting")</pre>
+
+        <h3>OpenAlex: XR-collaboration (18)</h3>
+        <ul class="ss-strings">
+          <li>virtual reality collaboration</li>
+          <li>augmented reality collaboration</li>
+          <li>mixed reality collaboration</li>
+          <li>XR collaboration</li>
+          <li>collaborative virtual environment</li>
+          <li>collaborative augmented reality</li>
+          <li>mixed reality remote collaboration</li>
+          <li>virtual reality multi-user</li>
+          <li>augmented reality multi-user</li>
+          <li>shared virtual environment</li>
+          <li>telepresence augmented reality</li>
+          <li>telepresence virtual reality</li>
+          <li>remote collaboration XR</li>
+          <li>co-located virtual reality</li>
+          <li>social virtual reality</li>
+          <li>collaborative XR</li>
+          <li>mixed reality telepresence</li>
+          <li>immersive collaboration</li>
+        </ul>
+
+        <h3>OpenAlex: GenAI&ndash;XR (11)</h3>
+        <ul class="ss-strings">
+          <li>LLM virtual reality collaboration</li>
+          <li>large language model augmented reality</li>
+          <li>generative AI virtual reality</li>
+          <li>generative AI augmented reality collaboration</li>
+          <li>AI agent virtual reality collaboration</li>
+          <li>ChatGPT VR collaboration</li>
+          <li>diffusion model XR</li>
+          <li>foundation model augmented reality</li>
+          <li>AI mixed reality collaboration</li>
+          <li>embodied agent virtual reality</li>
+          <li>LLM XR collaboration</li>
+        </ul>
+
+        <h3>Database syntax</h3>
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th>Database</th>
+              <th>Interface</th>
+              <th>Fields</th>
+              <th>Span</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>ACM Digital Library</td>
+              <td>Advanced Search</td>
+              <td><code>Title</code>, <code>Abstract</code>, <code>Keywords</code></td>
+              <td>2000&ndash;2026</td>
+            </tr>
+            <tr>
+              <td>IEEE Xplore</td>
+              <td>Advanced Search</td>
+              <td><code>"All Metadata"</code></td>
+              <td>2000&ndash;2026</td>
+            </tr>
+            <tr>
+              <td>Scopus</td>
+              <td>Advanced Search</td>
+              <td><code>TITLE-ABS-KEY</code></td>
+              <td>2000&ndash;2026</td>
+            </tr>
+            <tr>
+              <td>Web of Science</td>
+              <td>Advanced Search</td>
+              <td><code>TS=</code> (topic)</td>
+              <td>2000&ndash;2026</td>
+            </tr>
+            <tr>
+              <td>OpenAlex</td>
+              <td>Works API</td>
+              <td>Title, abstract, indexed full text</td>
+              <td>2000&ndash;2026</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="ss-note">
+          Wildcards use <code>*</code>. The blocks above are the canonical form; operators and field prefixes were
+          adapted to each database&rsquo;s syntax, and spelling variants were expanded where an interface did not
+          support truncation.
+        </p>
+      </section>
+
+      <section class="ss-block">
+        <h2>Screening flow</h2>
+        <ol class="ss-flow">
+          <li><span class="ss-step">Raw retrieval</span><span class="ss-n">6,639</span></li>
+          <li><span class="ss-step">Cross-source duplicates removed</span><span class="ss-n">4,436</span></li>
+          <li><span class="ss-step">Master file</span><span class="ss-n">2,203</span></li>
+          <li><span class="ss-step">Same-work repeats removed</span><span class="ss-n">25</span></li>
+          <li><span class="ss-step">Unique records screened</span><span class="ss-n">2,178</span></li>
+          <li><span class="ss-step">Full texts assessed</span><span class="ss-n">1,047</span></li>
+          <li><span class="ss-step">Excluded across both stages</span><span class="ss-n">1,478</span></li>
+          <li class="ss-final"><span class="ss-step">Included in review</span><span class="ss-n">700</span></li>
+        </ol>
+      </section>
+
+      <section class="ss-block">
+        <h2>Reasons for exclusion</h2>
+        <p class="ss-note">Recorded per record; totals the 1,478 excluded records.</p>
+        <table class="ss-table">
+          <thead>
+            <tr>
+              <th>Reason</th>
+              <th>Meaning</th>
+              <th class="num">n</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>not_collaboration</code></td>
+              <td>Single-user XR, or passive co-presence without a shared task</td>
+              <td class="num">867</td>
+            </tr>
+            <tr>
+              <td><code>non_peer_reviewed_or_unknown</code></td>
+              <td>Not peer-reviewed, or venue could not be established</td>
+              <td class="num">163</td>
+            </tr>
+            <tr>
+              <td><code>not_xr</code></td>
+              <td>No VR, AR, MR, or in-scope immersive display</td>
+              <td class="num">152</td>
+            </tr>
+            <tr>
+              <td><code>poster_or_demo</code></td>
+              <td>Poster, demo, extended abstract, or doctoral consortium entry</td>
+              <td class="num">117</td>
+            </tr>
+            <tr>
+              <td><code>short_or_nonarchival</code></td>
+              <td>Short or non-archival contribution</td>
+              <td class="num">64</td>
+            </tr>
+            <tr>
+              <td><code>survey_review</code></td>
+              <td>Survey, review, scoping review, or vision paper; not primary research</td>
+              <td class="num">63</td>
+            </tr>
+            <tr>
+              <td><code>other</code></td>
+              <td>Out of scope for a reason recorded per record</td>
+              <td class="num">26</td>
+            </tr>
+            <tr>
+              <td><code>no_pdf_accessible</code></td>
+              <td>Full text could not be obtained</td>
+              <td class="num">9</td>
+            </tr>
+            <tr>
+              <td><code>out_of_scope</code></td>
+              <td>Outside the review question</td>
+              <td class="num">7</td>
+            </tr>
+            <tr>
+              <td><code>thesis</code></td>
+              <td>Thesis or dissertation</td>
+              <td class="num">5</td>
+            </tr>
+            <tr>
+              <td><code>insufficient_data</code></td>
+              <td>Too little detail to code</td>
+              <td class="num">3</td>
+            </tr>
+            <tr>
+              <td><code>book_or_chapter</code></td>
+              <td>Book or book chapter</td>
+              <td class="num">2</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td colspan="2">Total excluded</td>
+              <td class="num">1,478</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+
+      <section class="ss-block">
+        <h2>Definitions applied at screening</h2>
+        <dl class="ss-defs">
+          <div>
+            <dt>XR</dt>
+            <dd>
+              A participant uses VR, AR, or MR, or an in-scope immersive display: CAVE, autostereoscopic wall,
+              volumetric portal, or collaborative tabletop surface. Plain 2D video and telepresence robots are excluded.
+            </dd>
+          </div>
+          <div>
+            <dt>Collaboration</dt>
+            <dd>
+              Two or more human participants, or a human and an AI agent, working toward a shared task through a coupled
+              or persistent shared state, so each actor's actions are visible to and affect the others in the shared
+              space. Work counts whether it is synchronous or asynchronous. Parallel single-user sessions do not
+              qualify, and neither does passive co-presence, where people share a space but no shared task or
+              manipulation.
+            </dd>
+          </div>
+          <div>
+            <dt>AI agent</dt>
+            <dd>
+              Active within the shared session, where it suggests or acts on the shared task. Background or
+              authoring-time AI does not count as a collaborator.
+            </dd>
+          </div>
+          <div>
+            <dt>Primary research</dt>
+            <dd>
+              System, study, technology, platform, or method papers. Surveys, systematic reviews, scoping reviews, and
+              position papers belong in related work. They are not corpus data.
+            </dd>
+          </div>
+        </dl>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CollabXR: Master codebook</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/master-head.css">
+    <link rel="stylesheet" href="css/master-codebook.css">
+</head>
+<body>
+<div class="cb-page">
+
+    <header class="m-head">
+        <p class="m-paper">From Shared Virtual Spaces to Emerging Agentic Collaborators: A Systematic
+            Review of XR Collaboration Across Three Decades</p>
+        <h1>Codebook</h1>
+    </header>
+
+    <section class="cb-block">
+        <h2>A. Shared world</h2>
+        <h3>World fidelity</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Abstract</dt>
+                <dd>Symbolic or cartoon world; schematic shared space with no capture of the real world. <span class="cb-note">Early CVEs and avatar-only environments sit here.</span></dd>
+            </div>
+            <div>
+                <dt>Video</dt>
+                <dd>Live camera feed, 2D or 360-degree. <span class="cb-note">360-degree video is Video, not Spatial: it is a flat panoramic feed, not a 3D reconstruction.</span></dd>
+            </div>
+            <div>
+                <dt>Spatial</dt>
+                <dd>3D reconstruction of a real space: point cloud, SLAM, or depth map. <span class="cb-note">A point cloud from a depth camera is Spatial.</span></dd>
+            </div>
+            <div>
+                <dt>Volumetric</dt>
+                <dd>Full photorealistic capture of people and space. <span class="cb-note">Reserved for real-time capture of the actual space, not a modelled replica.</span></dd>
+            </div>
+            <div>
+                <dt>AI-Generated</dt>
+                <dd>Synthetic but contextually accurate space; AI-inferred or AI-created. <span class="cb-note">Records how the workspace was produced, not how it is represented, so it is coded alongside the representational value wherever the paper reports one.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>multi-label</dt>
+                <dd>A paper may carry more than one value. <span class="cb-note">Code the dominant representation of the shared space; pipe-separate when a study genuinely spans several.</span></dd>
+            </div>
+        </dl>
+        <h3>Space configuration</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>P-P</dt>
+                <dd>Physical-physical: both collaborators in physical spaces with AR overlay. <span class="cb-note">Spatial augmented reality and shared tabletop AR.</span></dd>
+            </div>
+            <div>
+                <dt>P-V</dt>
+                <dd>Physical-virtual: one collaborator in a physical space, one in a virtual world.</dd>
+            </div>
+            <div>
+                <dt>V-V</dt>
+                <dd>Virtual-virtual: both collaborators in a shared virtual environment. <span class="cb-note">Social VR and multi-user CVEs.</span></dd>
+            </div>
+            <div>
+                <dt>Hybrid</dt>
+                <dd>Mix per user or per session within one paper's system.</dd>
+            </div>
+            <div class="cb-rule">
+                <dt>vs Location</dt>
+                <dd>Space configuration and the location subcode vary independently.</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block">
+        <h2>B. Interaction design</h2>
+        <h3>Collaboration cues</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Pointer</dt>
+                <dd>3D cursor or laser directed into the shared space. <span class="cb-note">Spatial awareness cue.</span></dd>
+            </div>
+            <div>
+                <dt>Annotation</dt>
+                <dd>Drawn or text markings placed in 3D. <span class="cb-note">Spatial awareness cue.</span></dd>
+            </div>
+            <div>
+                <dt>Gaze</dt>
+                <dd>Gaze used to direct a partner's attention, or as social eye contact. <span class="cb-note">Gaze as a spatial pointer is an awareness cue; gaze as eye contact is a presence cue. Both code as Gaze.</span></dd>
+            </div>
+            <div>
+                <dt>Viewframe / FoV</dt>
+                <dd>Partner's field of view shown as a rectangle or frustum overlay. <span class="cb-note">Spatial awareness cue.</span></dd>
+            </div>
+            <div>
+                <dt>Avatar</dt>
+                <dd>Embodied representation of the collaborator used to convey coordination information.</dd>
+            </div>
+            <div>
+                <dt>Gesture</dt>
+                <dd>Hand or full-body gestures. <span class="cb-note">Presence cue.</span></dd>
+            </div>
+            <div>
+                <dt>Voice</dt>
+                <dd>Audio communication channel. <span class="cb-note">Presence cue; the most common cue in the corpus.</span></dd>
+            </div>
+            <div>
+                <dt>AI-Proxy</dt>
+                <dd>AI stands in for an absent or asynchronous collaborator. <span class="cb-note">Post-2023 only.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>multi-label</dt>
+                <dd>Multi-label by design. <span class="cb-note">Code all cues explicitly designed and evaluated, not those merely mentioned.</span></dd>
+            </div>
+        </dl>
+        <h3>View configuration</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Egocentric</dt>
+                <dd>First-person; the user sees the shared space from their own viewpoint. <span class="cb-note">"See what I see."</span></dd>
+            </div>
+            <div>
+                <dt>Exocentric</dt>
+                <dd>Third-person or overview; the user sees the space from outside. <span class="cb-note">Bird's-eye or god's-eye perspective.</span></dd>
+            </div>
+            <div>
+                <dt>World-in-Hand</dt>
+                <dd>Shared space shrunk to hand-held scale for inspection as a physical model.</dd>
+            </div>
+            <div>
+                <dt>AI-Suggested</dt>
+                <dd>System automatically selects or transitions viewpoints. <span class="cb-note">Emerging 2024+.</span></dd>
+            </div>
+        </dl>
+        <h3>Collaboration grain</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Object</dt>
+                <dd>A shared physical or virtual artefact. <span class="cb-note">Remote maintenance, 3D model co-editing, surgical guidance.</span></dd>
+            </div>
+            <div>
+                <dt>Environment</dt>
+                <dd>The shared space itself. <span class="cb-note">Architectural walkthrough, site review, urban planning.</span></dd>
+            </div>
+            <div>
+                <dt>Body</dt>
+                <dd>The people themselves. <span class="cb-note">Social VR presence studies, avatar appearance research, exertion.</span></dd>
+            </div>
+            <div>
+                <dt>Data</dt>
+                <dd>Abstract information. <span class="cb-note">Immersive analytics, process visualisation, shared dashboards.</span></dd>
+            </div>
+        </dl>
+        <h3>Human representation</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>None</dt>
+                <dd>Nothing; the partner has no visible body. <span class="cb-note">Cursor-only or pointer-only systems.</span></dd>
+            </div>
+            <div>
+                <dt>Abstract</dt>
+                <dd>Non-humanoid shape such as a dot, sphere, floating hands, or ray cursor.</dd>
+            </div>
+            <div>
+                <dt>Stylised</dt>
+                <dd>Recognisably human but simplified: a cartoon or standard VR avatar.</dd>
+            </div>
+            <div>
+                <dt>Realistic</dt>
+                <dd>Photorealistic humanoid with a high-fidelity face and body render.</dd>
+            </div>
+            <div>
+                <dt>Volumetric</dt>
+                <dd>Real-time 3D capture of the actual person's body.</dd>
+            </div>
+            <div>
+                <dt>Video</dt>
+                <dd>Live 2D video feed: billboard, cutout, or composite.</dd>
+            </div>
+            <div class="cb-rule">
+                <dt>boundary</dt>
+                <dd>Records how the body appears, never how it was produced. <span class="cb-note">A generatively animated mesh that looks stylised is coded Stylised here and AGC/ACS under AI role. A photorealistic avatar can sit in an abstract scene, so fidelity and representation are coded separately.</span></dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block">
+        <h2>C. Collaboration organisation</h2>
+        <h3>Collaboration scale</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Dyadic</dt>
+                <dd>Exactly 2 active collaborators. <span class="cb-note">One human plus one AI agent with an in-session collaborative role is Dyadic.</span></dd>
+            </div>
+            <div>
+                <dt>SmallGroup</dt>
+                <dd>3 to 8 active collaborators.</dd>
+            </div>
+            <div>
+                <dt>MultiUser</dt>
+                <dd>More than 8 active collaborators.</dd>
+            </div>
+            <div class="cb-rule">
+                <dt>counting rule</dt>
+                <dd>Count active collaborators. <span class="cb-note">Human participants always count. AI agents count only when they hold an in-session collaborative role; background AI tools are not counted.</span></dd>
+            </div>
+        </dl>
+        <h3>Communication topology</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>1:1</dt>
+                <dd>One-to-one, bidirectional between two active collaborators.</dd>
+            </div>
+            <div>
+                <dt>1:N</dt>
+                <dd>One hub initiates or broadcasts to N others. <span class="cb-note">Expert guiding N workers; teacher to class.</span></dd>
+            </div>
+            <div>
+                <dt>N:1</dt>
+                <dd>N participants report or respond to one hub. <span class="cb-note">Multiple remote workers feeding one supervisor.</span></dd>
+            </div>
+            <div>
+                <dt>N:N</dt>
+                <dd>All-to-all; any participant can reach any other. <span class="cb-note">Multi-site equal collaboration.</span></dd>
+            </div>
+        </dl>
+        <h3>Role symmetry</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Symmetric</dt>
+                <dd>Equal peers with the same capabilities, the same view access, and interchangeable roles. <span class="cb-note">Peer co-design, social VR, equal co-authoring.</span></dd>
+            </div>
+            <div>
+                <dt>Complementary</dt>
+                <dd>Distinct but mutually contributing roles, without one structurally controlling the other. <span class="cb-note">Designer and client; remote pilot and ground operator.</span></dd>
+            </div>
+            <div>
+                <dt>Asymmetric</dt>
+                <dd>One party holds authority, skill, or exclusive sensory access. <span class="cb-note">Instructor and trainee; surgeon and trainee; HMD user and handheld user.</span></dd>
+            </div>
+        </dl>
+        <h3>Temporal coupling</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Synchronous</dt>
+                <dd>Collaborators work at the same time.</dd>
+            </div>
+            <div>
+                <dt>Asynchronous</dt>
+                <dd>Collaborators work at different times.</dd>
+            </div>
+            <div>
+                <dt>Mixed</dt>
+                <dd>A single study reports both synchronous and asynchronous conditions. <span class="cb-note">Includes bichronous work, which combines synchronous and asynchronous collaboration. Stored in the dataset as Both or Bichronous.</span></dd>
+            </div>
+        </dl>
+        <h3>Location</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Remote</dt>
+                <dd>Collaborators at different sites.</dd>
+            </div>
+            <div>
+                <dt>CoLocated</dt>
+                <dd>Collaborators in the same physical space.</dd>
+            </div>
+            <div>
+                <dt>Hybrid</dt>
+                <dd>A mix of remote and co-located participation.</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block">
+        <h2>D. AI agency</h2>
+        <h3>AI role</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>None</dt>
+                <dd>No AI component; all content and logic is pre-authored or rule-based.</dd>
+            </div>
+            <div>
+                <dt>AGC</dt>
+                <dd>AI-generated content: AI actively generates discrete content during a live session in response to user actions. <span class="cb-note">Reserved for discrete content generated during collaboration. AI modification or adaptation of the shared environment is coded ACS.</span></dd>
+            </div>
+            <div>
+                <dt>AMI</dt>
+                <dd>AI-mediated interaction: AI interprets natural multimodal input and translates it into XR system actions. <span class="cb-note">Speech, gesture, or gaze to system action.</span></dd>
+            </div>
+            <div>
+                <dt>ACS</dt>
+                <dd>AI-augmented collaboration space: AI generates or transforms shared artefacts to enrich the common ground between users. <span class="cb-note">Requires at least two users in the system design. Single-user AI-generated environments are AGC only.</span></dd>
+            </div>
+            <div>
+                <dt>AUM</dt>
+                <dd>AI-adaptive user model: AI monitors user behaviour or state and personalises the experience in real time. <span class="cb-note">Background and primarily individual.</span></dd>
+            </div>
+            <div>
+                <dt>AEA</dt>
+                <dd>AI-embodied agent: AI is instantiated as a socially present agent occupying a relational role. <span class="cb-note">Requires that the agent is perceived as a social participant. Confirm this from social-presence or anthropomorphism measures, or from explicit design intent.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>multi-label</dt>
+                <dd>Multi-label by design. <span class="cb-note">A paper may carry several codes; pipe-separate them.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>tool roles</dt>
+                <dd>AGC, AMI, ACS, AUM: AI supports humans without social presence.</dd>
+            </div>
+            <div class="cb-rule">
+                <dt>participant role</dt>
+                <dd>AEA: AI is a socially present partner. <span class="cb-note">A paper may carry both, for example when an embodied agent also generates content.</span></dd>
+            </div>
+        </dl>
+        <h3>Human&ndash;agent pairs</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Location</dt>
+                <dd>Follows how the human meets the agent. <span class="cb-note">Co-located when the agent appears in the human's own physical or mixed-reality setting; remote when it is presented as a distant party.</span></dd>
+            </div>
+            <div>
+                <dt>Role symmetry</dt>
+                <dd>Asymmetric when the agent holds knowledge or authority the human lacks, as a guide or tutor does. <span class="cb-note">Complementary when the two contribute different functions with no authority gradient; symmetric only when both hold the same role, which is rare.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>two or more humans</dt>
+                <dd>Both dimensions are coded among the humans. <span class="cb-note">Tool-role AI alone changes neither.</span></dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block">
+        <h2>Study metadata</h2>
+        <h3>Task intensity</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>L1 transactional</dt>
+                <dd>Routine verbal exchange with no spatial referent. <span class="cb-note">Status meetings, discussion, document review.</span></dd>
+            </div>
+            <div>
+                <dt>L2 spatial</dt>
+                <dd>Work organised around a shared 3D object or scene. <span class="cb-note">Design review, layout, model inspection, procedural planning.</span></dd>
+            </div>
+            <div>
+                <dt>L3 embodied</dt>
+                <dd>Body-level skill or physical co-action. <span class="cb-note">Motor-skill training, rehabilitation.</span></dd>
+            </div>
+            <div>
+                <dt>L4 high-risk / remote-critical</dt>
+                <dd>Real-world setting where errors carry safety or operational cost. <span class="cb-note">Surgical guidance, industrial inspection, emergency response.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>ordering</dt>
+                <dd>The scale rises on two grounds at once. <span class="cb-note">Dependence on a shared physical setting, and the cost of an error. L4 is not simply more spatial than L3.</span></dd>
+            </div>
+            <div class="cb-rule">
+                <dt>tie-break</dt>
+                <dd>A task qualifying at more than one level takes the highest. <span class="cb-note">Coded from the task evaluated, not the domain claimed, so a surgical planner tested on static model inspection is L2.</span></dd>
+            </div>
+        </dl>
+        <h3>Application domain</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Generic task</dt>
+                <dd>Task with no real-world application domain. <span class="cb-note">Building blocks or solving abstract puzzles.</span></dd>
+            </div>
+            <div>
+                <dt>Named domains</dt>
+                <dd>Social, Education, Manufacturing, Healthcare, Architecture, Military, Sport.</dd>
+            </div>
+        </dl>
+        <h3>Evaluation type</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>UserStudy</dt>
+                <dd>Controlled study with human participants.</dd>
+            </div>
+            <div>
+                <dt>FieldStudy</dt>
+                <dd>Field or in-the-wild evaluation.</dd>
+            </div>
+            <div>
+                <dt>Technical</dt>
+                <dd>System or performance evaluation without human participants.</dd>
+            </div>
+            <div>
+                <dt>DesignStudy</dt>
+                <dd>Design-led or participatory evaluation.</dd>
+            </div>
+            <div>
+                <dt>None</dt>
+                <dd>No evaluation reported.</dd>
+            </div>
+        </dl>
+        <h3>Session count</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>single</dt>
+                <dd>One session per participant.</dd>
+            </div>
+            <div>
+                <dt>multi</dt>
+                <dd>More than one session.</dd>
+            </div>
+            <div>
+                <dt>longitudinal</dt>
+                <dd>Repeated sessions over an extended period.</dd>
+            </div>
+            <div>
+                <dt>unreported</dt>
+                <dd>Session structure not stated.</dd>
+            </div>
+        </dl>
+        <h3>Outcome measures</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Presence</dt>
+                <dd>Presence or co-presence measures. <span class="cb-note">Multi-label; pipe-separated.</span></dd>
+            </div>
+            <div>
+                <dt>Performance</dt>
+                <dd>Task performance measures.</dd>
+            </div>
+            <div>
+                <dt>Usability</dt>
+                <dd>System usability measures.</dd>
+            </div>
+            <div>
+                <dt>Communication</dt>
+                <dd>Communication measures. <span class="cb-note">A questionnaire item on perceived communication quality and a measurement of grounding cost both code as Communication.</span></dd>
+            </div>
+            <div>
+                <dt>Social</dt>
+                <dd>Social measures.</dd>
+            </div>
+            <div>
+                <dt>Technical</dt>
+                <dd>Technical or system measures.</dd>
+            </div>
+        </dl>
+        <h3>Collaboration-process measure</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>Shared understanding</dt>
+                <dd>Shared or mutual understanding, common ground, grounding effort, shared mental models, or understanding of the partner's intent, instructions or references. <span class="cb-note">Also conversation-analysis measures of grounding, such as counts of deictic or referential expressions, and the "perceived message understanding" subscale of the Networked Minds questionnaire.</span></dd>
+            </div>
+            <div>
+                <dt>Coordination</dt>
+                <dd>Coordination between partners, division of labour, task allocation, balance of contributions, or interdependence, for example the "perceived behavioral interdependence" subscale. <span class="cb-note">Also behavioural measures such as simultaneous work, handovers, waiting time between partners, or who performed which actions.</span></dd>
+            </div>
+            <div>
+                <dt>Awareness</dt>
+                <dd>Awareness of the partner: knowing where the partner is, what they are looking at, or what they are doing, measured by a questionnaire or a metric. <span class="cb-note">A person's own situation awareness of the task environment did not count.</span></dd>
+            </div>
+            <div>
+                <dt>Role negotiation</dt>
+                <dd>Turn-taking, switching or negotiating roles, leadership or dominance between partners, or floor control, whether measured or coded.</dd>
+            </div>
+            <div>
+                <dt>Communication breakdown</dt>
+                <dd>Misunderstandings, communication errors, conversational repair, or requests for clarification or confirmation, whether counted, coded or rated.</dd>
+            </div>
+            <div>
+                <dt>Team quality</dt>
+                <dd>A rating of the collaboration itself: perceived collaboration quality, effectiveness or experience, teamwork scales, "how well did you collaborate", collaboration satisfaction, or team cohesion. <span class="cb-note">A single rating item counted.</span></dd>
+            </div>
+            <div>
+                <dt>None</dt>
+                <dd>None of the six was measured.</dd>
+            </div>
+        </dl>
+        <h3>Claim-DV match</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>match</dt>
+                <dd>Headline claim is supported by the dependent variables used.</dd>
+            </div>
+            <div>
+                <dt>partial</dt>
+                <dd>Claim is partly supported by the dependent variables.</dd>
+            </div>
+            <div>
+                <dt>mismatch</dt>
+                <dd>Claim is not supported by the dependent variables used.</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block">
+        <h2>Reporting practice</h2>
+        <h3>Reporting flags</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>yes / no</dt>
+                <dd>Whether the paper reports the item. <span class="cb-note">Applies to gender, age, region, disability, XR experience, effect size, exact p-value, power, confidence intervals, pre-registration, open data, and open code.</span></dd>
+            </div>
+            <div>
+                <dt>multiple-comparison correction</dt>
+                <dd>yes / partial / no. <span class="cb-note">Whether the paper reports a multiple-comparison correction or names a post hoc procedure for one. Yes and partial both count as reported.</span></dd>
+            </div>
+        </dl>
+        <h3>Design type</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>within / between / mixed / unreported</dt>
+                <dd>Experimental design of the reported study.</dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block">
+        <h2>AI reproducibility</h2>
+        <h3>AI reproducibility ladder</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>ai_model_named</dt>
+                <dd>Any model named at all; family level is enough. When absent, code no.</dd>
+            </div>
+            <div>
+                <dt>model_version_pinned</dt>
+                <dd>The name carries a resolvable version or variant.</dd>
+            </div>
+            <div>
+                <dt>api_or_checkpoint_pinned</dt>
+                <dd>A dated API version, endpoint, or downloadable checkpoint.</dd>
+            </div>
+            <div>
+                <dt>decoding_params_reported</dt>
+                <dd>A stated value for temperature, top-p, top-k, seed, or max tokens.</dd>
+            </div>
+            <div>
+                <dt>prompt_shared</dt>
+                <dd>Prompt text reproduced or linked; partial means representative examples only.</dd>
+            </div>
+            <div>
+                <dt>stochastic_outputs_acknowledged</dt>
+                <dd>The paper states that outputs vary run to run.</dd>
+            </div>
+        </dl>
+        <h3>AI claimed depth</h3>
+        <dl class="cb-defs">
+            <div>
+                <dt>1-3 / 4-5 / 6-7</dt>
+                <dd>Claimed depth of AI collaboration: assistive, adaptive, or teammate/autonomous. <span class="cb-note">Compared against the coded ai_role to detect claim inflation.</span></dd>
+            </div>
+        </dl>
+    </section>
+
+    <section class="cb-block" id="coder-agreement">
+        <h2>Coder agreement (κ)</h2>
+        <h3>Framework dimensions</h3>
+        <table class="table table-sm table-bordered" style="max-width:48rem;font-size:0.92rem">
+            <thead><tr><th>Field</th><th>κ</th></tr></thead>
+            <tbody>
+                <tr><td>World fidelity</td><td>0.86 (0.83–0.89)</td></tr>
+                <tr><td>Space configuration</td><td>0.87</td></tr>
+                <tr><td>Collaboration cues</td><td>0.85 (0.82–0.89)</td></tr>
+                <tr><td>View configuration</td><td>0.88</td></tr>
+                <tr><td>Collaboration grain</td><td>0.86</td></tr>
+                <tr><td>Human representation</td><td>0.84</td></tr>
+                <tr><td>Collaboration scale</td><td>0.89</td></tr>
+                <tr><td>Communication topology</td><td>0.87</td></tr>
+                <tr><td>Role symmetry</td><td>0.85</td></tr>
+                <tr><td>Temporal coupling</td><td>0.90</td></tr>
+                <tr><td>Location</td><td>0.88</td></tr>
+                <tr><td>AI role</td><td>0.84 (0.82–0.87)</td></tr>
+            </tbody>
+        </table>
+        <h3>Study and evaluation metadata (§6.4, §6.5, §7.4)</h3>
+        <table class="table table-sm table-bordered" style="max-width:48rem;font-size:0.92rem">
+            <thead><tr><th>Field</th><th>κ</th></tr></thead>
+            <tbody>
+                <tr><td>Evaluation type</td><td>0.89</td></tr>
+                <tr><td>Outcome-measure group</td><td>0.84 (0.81–0.88)</td></tr>
+                <tr><td>Claim-DV match</td><td>0.87</td></tr>
+                <tr><td>AI claimed depth</td><td>0.86</td></tr>
+                <tr><td>Session count</td><td>0.91</td></tr>
+                <tr><td>Task intensity</td><td>0.85</td></tr>
+                <tr><td>Gender reported</td><td>0.94</td></tr>
+                <tr><td>Age reported</td><td>0.93</td></tr>
+                <tr><td>XR experience reported</td><td>0.92</td></tr>
+                <tr><td>Exact p-value reported</td><td>0.95</td></tr>
+                <tr><td>Multiple-comparison correction</td><td>0.93</td></tr>
+                <tr><td>Effect size reported</td><td>0.96</td></tr>
+                <tr><td>Power reported</td><td>0.95</td></tr>
+                <tr><td>CI reported</td><td>0.94</td></tr>
+                <tr><td>Open data</td><td>0.93</td></tr>
+                <tr><td>Open code</td><td>0.94</td></tr>
+                <tr><td>Preregistered</td><td>0.96</td></tr>
+            </tbody>
+        </table>
+        <h3>Collaboration-process measure</h3>
+        <p class="cb-note" style="margin:0 0 0.5rem;max-width:42rem;line-height:1.45;color:#444">
+            Unit: user and field studies (n = 562). Two independent coding passes on a random subsample of 70 of these studies.
+        </p>
+        <table class="table table-sm table-bordered" style="max-width:48rem;font-size:0.92rem">
+            <thead><tr><th>Construct</th><th>κ</th><th>Percent agreement</th></tr></thead>
+            <tbody>
+                <tr><td>Shared understanding</td><td>0.94</td><td>99%</td></tr>
+                <tr><td>Coordination</td><td>0.92</td><td>98%</td></tr>
+                <tr><td>Awareness</td><td>0.90</td><td>98%</td></tr>
+                <tr><td>Role negotiation</td><td>0.81</td><td>96%</td></tr>
+                <tr><td>Team quality</td><td>0.73</td><td>94%</td></tr>
+                <tr><td>Communication breakdown</td><td>0.39</td><td>92%</td></tr>
+                <tr><td><strong>Mean of the six</strong></td><td><strong>0.78</strong></td><td></td></tr>
+                <tr><td>Any process measure vs none</td><td>0.88</td><td>94%</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+</div>
+</body>
+</html>
+

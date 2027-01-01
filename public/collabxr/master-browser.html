@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>CollabXR: Data analysis</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/master-head.css">
+    <link rel="stylesheet" href="css/master-browser.css">
+</head>
+<body>
+<div class="mb-page">
+
+    <header class="m-head">
+        <p class="m-paper">From Shared Virtual Spaces to Emerging Agentic Collaborators: A Systematic
+            Review of XR Collaboration Across Three Decades</p>
+        <h1>Data analysis</h1>
+    </header>
+
+    <section class="mb-teaser">
+        <img src="imgs/teaser-academic.svg" alt="Ten-dimensional analytical framework for XR collaboration">
+    </section>
+    <p class="mb-cap">
+        Ten-dimensional analytical framework for XR collaboration, 2000&ndash;2026.
+    </p>
+
+    <section class="mb-figs">
+
+        <figure>
+            <img src="imgs/venue-domain-pubtype.svg" alt="Venue by application context and paper type">
+            <figcaption>Application context and paper-type composition across the ten largest named venues.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/vol-over-time-lab-field.svg" alt="Publication volume over time with lab and field share">
+            <figcaption>Publication activity and evaluation setting over time.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/attractor-over-time.svg" alt="Dominant collaboration configurations by year">
+            <figcaption>Annual counts for the dominant remote&ndash;synchronous configurations, with HMD releases marked.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/eval-lab-field.svg" alt="Evaluation mix over the consumer HMD window">
+            <figcaption>Evaluation mix in the consumer-HMD window, 2014&ndash;2026.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/rq2-c10-kde-alternate.svg" alt="Outcome family lean across representation and fidelity">
+            <figcaption>Outcome-family lean across human representation and world fidelity. Each density is scaled to its own peak, so the surface compares relative concentration.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/reporting-practices-over-time.svg" alt="Reporting practices by decade">
+            <figcaption>Reporting practices by decade. Cell values are counts; the dumbbell marks the rate.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/ai-joins-the-crowd.svg" alt="AI and non-AI papers in the design space">
+            <figcaption>AI and non-AI papers in the 2020&ndash;2026 world fidelity &times; collaboration-scale space.</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imgs/task-intensity-domain.svg" alt="Task intensity within each application domain">
+            <figcaption>Task intensity (L1&ndash;L4) within each application domain, as a share of that domain's papers.</figcaption>
+        </figure>
+
+    </section>
+
+    <section style="max-width:60rem;margin:2.5rem auto 0">
+        <h2 style="font-size:1.1rem;font-weight:700">World-fidelity encodings compared (&sect;6.5)</h2>
+        <p style="font-size:.9rem;color:#444">World fidelity is multi-label, so the two comparisons that use it were run under three encodings: the primary value of each paper, multi-label papers dropped, and each label as a yes/no indicator.</p>
+        <div class="table-responsive"><table class="table table-sm table-bordered" style="font-size:.9rem;background:#fff">
+            <thead><tr><th>Comparison</th><th>Encoding</th><th>n</th><th>&chi;&sup2; (df)</th><th>Cram&eacute;r's V</th><th>p</th></tr></thead>
+            <tbody>
+                <tr><td>Persistent configuration vs. rest</td><td>Primary value</td><td>238 vs. 462</td><td>52.32 (4)</td><td>0.27</td><td>&lt;0.001</td></tr>
+                <tr><td>Persistent configuration vs. rest</td><td>Multi-label papers dropped</td><td>210 vs. 443</td><td>41.01 (4)</td><td>0.25</td><td>&lt;0.001</td></tr>
+                <tr><td>Persistent configuration vs. rest</td><td>Label indicators</td><td>238 vs. 462</td><td>49.55 (4)</td><td>0.26</td><td>&lt;0.001</td></tr>
+                <tr><td>AI vs. non-AI, 2020&ndash;2026</td><td>Primary value</td><td>43 vs. 437</td><td>18.34 (3)</td><td>0.20</td><td>0.004</td></tr>
+                <tr><td>AI vs. non-AI, 2020&ndash;2026</td><td>Multi-label papers dropped</td><td>34 vs. 410</td><td>14.93 (3)</td><td>0.18</td><td>0.011</td></tr>
+                <tr><td>AI vs. non-AI, 2020&ndash;2026</td><td>Label indicators</td><td>44 vs. 437</td><td>19.17 (3)</td><td>0.19</td><td>0.002</td></tr>
+            </tbody>
+        </table></div>
+    </section>
+
+</div>
+
+</body>
+</html>

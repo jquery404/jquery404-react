@@ -1,0 +1,273 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" width="100%" style="font-family:-apple-system,Segoe UI,sans-serif"><rect width="980" height="600" fill="#ffffff"/>
+<text x="318" y="32" text-anchor="middle" font-size="18" font-weight="600" fill="#111827">Application domain</text>
+<text x="171.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 171.0 146)">Generic task</text>
+<text x="213.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 213.0 146)">Social</text>
+<text x="255.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 255.0 146)">Education</text>
+<text x="297.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 297.0 146)">Manufacturing</text>
+<text x="339.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 339.0 146)">Healthcare</text>
+<text x="381.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 381.0 146)">Architecture</text>
+<text x="423.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 423.0 146)">Military</text>
+<text x="465.0" y="146" text-anchor="start" font-size="16" fill="#111827" transform="rotate(-90 465.0 146)">Sport</text>
+<text x="142" y="177.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">CHI</text>
+<text x="142" y="194.0" text-anchor="end" font-size="14" fill="#111111">n=119</text>
+<rect x="151.0" y="160.0" width="40.0" height="28.0" fill="#2f80ed"/>
+<text x="171.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">56</text>
+<rect x="193.0" y="160.0" width="40.0" height="28.0" fill="#609ef1"/>
+<text x="213.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">31</text>
+<rect x="235.0" y="160.0" width="40.0" height="28.0" fill="#8bb8f5"/>
+<text x="255.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">15</text>
+<rect x="281.0" y="160.0" width="32.0" height="28.0" fill="#bbd6fa"/>
+<text x="297.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">4</text>
+<rect x="323.0" y="160.0" width="32.0" height="28.0" fill="#b5d2f9"/>
+<text x="339.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">5</text>
+<rect x="365.0" y="160.0" width="32.0" height="28.0" fill="#b5d2f9"/>
+<text x="381.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">5</text>
+<rect x="407.0" y="160.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="423.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="449.0" y="160.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="465.0" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<text x="142" y="217.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">IEEE VR</text>
+<text x="142" y="234.0" text-anchor="end" font-size="14" fill="#111111">n=70</text>
+<rect x="151.0" y="200.0" width="40.0" height="28.0" fill="#4e93ef"/>
+<text x="171.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">39</text>
+<rect x="193.0" y="200.0" width="40.0" height="28.0" fill="#9dc4f7"/>
+<text x="213.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">10</text>
+<rect x="235.0" y="200.0" width="40.0" height="28.0" fill="#9dc4f7"/>
+<text x="255.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">10</text>
+<rect x="281.0" y="200.0" width="32.0" height="28.0" fill="#b0cff9"/>
+<text x="297.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">6</text>
+<rect x="323.0" y="200.0" width="32.0" height="28.0" fill="#c2dafa"/>
+<text x="339.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">3</text>
+<rect x="365.0" y="200.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="381.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<text x="423.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="257.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">ISMAR</text>
+<text x="142" y="274.0" text-anchor="end" font-size="14" fill="#111111">n=47</text>
+<rect x="151.0" y="240.0" width="40.0" height="28.0" fill="#6ca5f2"/>
+<text x="171.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">26</text>
+<rect x="193.0" y="240.0" width="40.0" height="28.0" fill="#99c1f7"/>
+<text x="213.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">11</text>
+<rect x="239.0" y="240.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="255.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="281.0" y="240.0" width="32.0" height="28.0" fill="#bbd6fa"/>
+<text x="297.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">4</text>
+<rect x="323.0" y="240.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="339.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="365.0" y="240.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="381.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="407.0" y="240.0" width="32.0" height="28.0" fill="#c2dafa"/>
+<text x="423.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">3</text>
+<text x="465.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="297.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">PACMHCI</text>
+<text x="142" y="314.0" text-anchor="end" font-size="14" fill="#111111">n=44</text>
+<rect x="151.0" y="280.0" width="40.0" height="28.0" fill="#6ea7f2"/>
+<text x="171.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">25</text>
+<rect x="193.0" y="280.0" width="40.0" height="28.0" fill="#99c1f7"/>
+<text x="213.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">11</text>
+<rect x="239.0" y="280.0" width="32.0" height="28.0" fill="#b0cff9"/>
+<text x="255.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">6</text>
+<rect x="281.0" y="280.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="297.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<text x="339.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<rect x="365.0" y="280.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="381.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<text x="423.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="337.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">TVCG</text>
+<text x="142" y="354.0" text-anchor="end" font-size="14" fill="#111111">n=42</text>
+<rect x="151.0" y="320.0" width="40.0" height="28.0" fill="#629ff1"/>
+<text x="171.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">30</text>
+<rect x="197.0" y="320.0" width="32.0" height="28.0" fill="#b0cff9"/>
+<text x="213.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">6</text>
+<rect x="239.0" y="320.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="255.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="281.0" y="320.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="297.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<rect x="323.0" y="320.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="339.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="365.0" y="320.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="381.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<text x="423.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="377.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">VRST</text>
+<text x="142" y="394.0" text-anchor="end" font-size="14" fill="#111111">n=40</text>
+<rect x="151.0" y="360.0" width="40.0" height="28.0" fill="#73aaf3"/>
+<text x="171.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">23</text>
+<rect x="193.0" y="360.0" width="40.0" height="28.0" fill="#9dc4f7"/>
+<text x="213.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">10</text>
+<rect x="239.0" y="360.0" width="32.0" height="28.0" fill="#b0cff9"/>
+<text x="255.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">6</text>
+<text x="297.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<rect x="323.0" y="360.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="339.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<text x="381.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="423.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="417.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">UIST</text>
+<text x="142" y="434.0" text-anchor="end" font-size="14" fill="#111111">n=27</text>
+<rect x="151.0" y="400.0" width="40.0" height="28.0" fill="#8fbbf6"/>
+<text x="171.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">14</text>
+<rect x="197.0" y="400.0" width="32.0" height="28.0" fill="#a2c6f7"/>
+<text x="213.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">9</text>
+<rect x="239.0" y="400.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="255.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<rect x="281.0" y="400.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="297.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<text x="339.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="381.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="423.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="457.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">CVE</text>
+<text x="142" y="474.0" text-anchor="end" font-size="14" fill="#111111">n=25</text>
+<rect x="151.0" y="440.0" width="40.0" height="28.0" fill="#96bff6"/>
+<text x="171.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">12</text>
+<rect x="197.0" y="440.0" width="32.0" height="28.0" fill="#b0cff9"/>
+<text x="213.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">6</text>
+<rect x="239.0" y="440.0" width="32.0" height="28.0" fill="#bbd6fa"/>
+<text x="255.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">4</text>
+<rect x="281.0" y="440.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="297.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<text x="339.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<rect x="365.0" y="440.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="381.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<text x="423.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="497.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">CSCW</text>
+<text x="142" y="514.0" text-anchor="end" font-size="14" fill="#111111">n=23</text>
+<rect x="151.0" y="480.0" width="40.0" height="28.0" fill="#99c1f7"/>
+<text x="171.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">11</text>
+<rect x="197.0" y="480.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="213.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<rect x="239.0" y="480.0" width="32.0" height="28.0" fill="#c2dafa"/>
+<text x="255.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">3</text>
+<rect x="281.0" y="480.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="297.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<rect x="323.0" y="480.0" width="32.0" height="28.0" fill="#cadffb"/>
+<text x="339.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<rect x="365.0" y="480.0" width="32.0" height="28.0" fill="#c2dafa"/>
+<text x="381.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">3</text>
+<rect x="407.0" y="480.0" width="32.0" height="28.0" fill="#d5e6fc"/>
+<text x="423.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">1</text>
+<text x="465.0" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="142" y="537.0" text-anchor="end" font-size="16" font-weight="600" fill="#111827">OzCHI</text>
+<text x="142" y="554.0" text-anchor="end" font-size="14" fill="#111111">n=16</text>
+<rect x="155.0" y="520.0" width="32.0" height="28.0" fill="#b5d2f9"/>
+<text x="171.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">5</text>
+<rect x="197.0" y="520.0" width="32.0" height="28.0" fill="#b0cff9"/>
+<text x="213.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">6</text>
+<rect x="239.0" y="520.0" width="32.0" height="28.0" fill="#b5d2f9"/>
+<text x="255.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">5</text>
+<text x="297.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="339.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="381.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="423.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<text x="465.0" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">0</text>
+<line x1="20" y1="560.0" x2="486.0" y2="560.0" stroke="#000000" stroke-width="1"/>
+<text x="142" y="577.0" text-anchor="end" font-size="16" font-weight="700" fill="#111827">Total</text>
+<rect x="151.0" y="560.0" width="40.0" height="28.0" fill="#2f80ed"/>
+<text x="171.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">241</text>
+<rect x="193.0" y="560.0" width="40.0" height="28.0" fill="#72a9f3"/>
+<text x="213.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">101</text>
+<rect x="235.0" y="560.0" width="40.0" height="28.0" fill="#94bef6"/>
+<text x="255.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">53</text>
+<rect x="277.0" y="560.0" width="40.0" height="28.0" fill="#b4d2f9"/>
+<text x="297.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">22</text>
+<rect x="319.0" y="560.0" width="40.0" height="28.0" fill="#c2dafa"/>
+<text x="339.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">13</text>
+<rect x="361.0" y="560.0" width="40.0" height="28.0" fill="#bdd7fa"/>
+<text x="381.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">16</text>
+<rect x="406.0" y="560.0" width="34.0" height="28.0" fill="#d3e5fc"/>
+<text x="423.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">5</text>
+<rect x="448.0" y="560.0" width="34.0" height="28.0" fill="#ddebfd"/>
+<text x="465.0" y="574.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#1f2937">2</text>
+<text x="745" y="100" text-anchor="middle" font-size="18" font-weight="700" fill="#111827">Publications Type</text>
+<rect x="526.0" y="114.0" width="438.0" height="30.0" fill="#ffffff" stroke="#111827" stroke-width="1"/>
+<rect x="551.1" y="123.0" width="10" height="10" fill="#2F80ED"/>
+<text x="567.1" y="133.0" font-size="14" fill="#111827">System</text>
+<rect x="623.7" y="123.0" width="10" height="10" fill="#EF312B"/>
+<text x="639.7" y="133.0" font-size="14" fill="#111827">Study</text>
+<rect x="688.8" y="123.0" width="10" height="10" fill="#00A65A"/>
+<text x="704.8" y="133.0" font-size="14" fill="#111827">Platform</text>
+<rect x="776.1" y="123.0" width="10" height="10" fill="#FFB000"/>
+<text x="792.1" y="133.0" font-size="14" fill="#111827">Method</text>
+<rect x="848.6" y="123.0" width="10" height="10" fill="#8C96A3"/>
+<text x="864.6" y="133.0" font-size="14" fill="#111827">Technology</text>
+<rect x="526.0" y="160.0" width="195.1" height="28.0" fill="#2F80ED"/>
+<text x="623.5" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">45%</text>
+<rect x="721.1" y="160.0" width="206.1" height="28.0" fill="#EF312B"/>
+<text x="824.1" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">47%</text>
+<rect x="927.2" y="160.0" width="22.1" height="28.0" fill="#00A65A"/>
+<text x="938.2" y="174.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">5%</text>
+<rect x="949.3" y="160.0" width="11.0" height="28.0" fill="#FFB000"/>
+<rect x="960.3" y="160.0" width="3.7" height="28.0" fill="#8C96A3"/>
+<rect x="526.0" y="200.0" width="106.4" height="28.0" fill="#2F80ED"/>
+<text x="579.2" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">24%</text>
+<rect x="632.4" y="200.0" width="262.8" height="28.0" fill="#EF312B"/>
+<text x="763.8" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">60%</text>
+<rect x="895.2" y="200.0" width="25.0" height="28.0" fill="#00A65A"/>
+<text x="907.7" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">6%</text>
+<rect x="920.2" y="200.0" width="31.3" height="28.0" fill="#FFB000"/>
+<text x="935.8" y="214.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">7%</text>
+<rect x="951.5" y="200.0" width="12.5" height="28.0" fill="#8C96A3"/>
+<rect x="526.0" y="240.0" width="130.5" height="28.0" fill="#2F80ED"/>
+<text x="591.2" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">30%</text>
+<rect x="656.5" y="240.0" width="205.0" height="28.0" fill="#EF312B"/>
+<text x="759.0" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">47%</text>
+<rect x="861.5" y="240.0" width="28.0" height="28.0" fill="#00A65A"/>
+<text x="875.5" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">6%</text>
+<rect x="889.4" y="240.0" width="28.0" height="28.0" fill="#FFB000"/>
+<text x="903.4" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">6%</text>
+<rect x="917.4" y="240.0" width="46.6" height="28.0" fill="#8C96A3"/>
+<text x="940.7" y="254.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">11%</text>
+<rect x="526.0" y="280.0" width="109.5" height="28.0" fill="#2F80ED"/>
+<text x="580.8" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">25%</text>
+<rect x="635.5" y="280.0" width="298.6" height="28.0" fill="#EF312B"/>
+<text x="784.8" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">68%</text>
+<rect x="934.1" y="280.0" width="29.9" height="28.0" fill="#FFB000"/>
+<text x="949.1" y="294.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">7%</text>
+<rect x="526.0" y="320.0" width="219.0" height="28.0" fill="#2F80ED"/>
+<text x="635.5" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">50%</text>
+<rect x="745.0" y="320.0" width="156.4" height="28.0" fill="#EF312B"/>
+<text x="823.2" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">36%</text>
+<rect x="901.4" y="320.0" width="41.7" height="28.0" fill="#00A65A"/>
+<text x="922.3" y="334.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">10%</text>
+<rect x="943.1" y="320.0" width="20.9" height="28.0" fill="#8C96A3"/>
+<rect x="526.0" y="360.0" width="76.6" height="28.0" fill="#2F80ED"/>
+<text x="564.3" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">18%</text>
+<rect x="602.6" y="360.0" width="251.8" height="28.0" fill="#EF312B"/>
+<text x="728.6" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">58%</text>
+<rect x="854.5" y="360.0" width="54.8" height="28.0" fill="#00A65A"/>
+<text x="881.9" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">12%</text>
+<rect x="909.2" y="360.0" width="43.8" height="28.0" fill="#FFB000"/>
+<text x="931.1" y="374.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">10%</text>
+<rect x="953.0" y="360.0" width="11.0" height="28.0" fill="#8C96A3"/>
+<rect x="526.0" y="400.0" width="373.1" height="28.0" fill="#2F80ED"/>
+<text x="712.6" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">85%</text>
+<rect x="899.1" y="400.0" width="16.2" height="28.0" fill="#00A65A"/>
+<rect x="915.3" y="400.0" width="16.2" height="28.0" fill="#FFB000"/>
+<rect x="931.6" y="400.0" width="32.4" height="28.0" fill="#8C96A3"/>
+<text x="947.8" y="414.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">7%</text>
+<rect x="526.0" y="440.0" width="210.2" height="28.0" fill="#2F80ED"/>
+<text x="631.1" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">48%</text>
+<rect x="736.2" y="440.0" width="157.7" height="28.0" fill="#EF312B"/>
+<text x="815.1" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">36%</text>
+<rect x="893.9" y="440.0" width="35.0" height="28.0" fill="#FFB000"/>
+<text x="911.4" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">8%</text>
+<rect x="929.0" y="440.0" width="35.0" height="28.0" fill="#8C96A3"/>
+<text x="946.5" y="454.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">8%</text>
+<rect x="526.0" y="480.0" width="171.4" height="28.0" fill="#2F80ED"/>
+<text x="611.7" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">39%</text>
+<rect x="697.4" y="480.0" width="152.3" height="28.0" fill="#EF312B"/>
+<text x="773.6" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">35%</text>
+<rect x="849.7" y="480.0" width="19.0" height="28.0" fill="#00A65A"/>
+<rect x="868.8" y="480.0" width="76.2" height="28.0" fill="#FFB000"/>
+<text x="906.9" y="494.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">17%</text>
+<rect x="945.0" y="480.0" width="19.0" height="28.0" fill="#8C96A3"/>
+<rect x="526.0" y="520.0" width="191.6" height="28.0" fill="#2F80ED"/>
+<text x="621.8" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">44%</text>
+<rect x="717.6" y="520.0" width="191.6" height="28.0" fill="#EF312B"/>
+<text x="813.4" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#ffffff">44%</text>
+<rect x="909.2" y="520.0" width="54.8" height="28.0" fill="#8C96A3"/>
+<text x="936.6" y="534.0" text-anchor="middle" dominant-baseline="central" font-size="22" font-weight="400" fill="#111827">12%</text>
+</svg>
