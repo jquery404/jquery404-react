@@ -43,3 +43,29 @@ body {
     font-size: 13px;
     color: #475569;
 }
+
+.ix-authors {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px 24px;
+    margin-top: 16px;
+    font-size: 13px;
+}
+
+.ix-authors strong,
+.ix-authors span,
+.ix-authors a {
+    display: block;
+}
+
+.ix-authors span {
+    color: #475569;
+}
+
+.ix-authors a {
+    color: #0f766e;
+}
+
+.ix-authors + h1 {
+    margin-top: 20px;
+}
